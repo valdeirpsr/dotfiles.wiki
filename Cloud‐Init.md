@@ -1,0 +1,1 @@
+Lista com algumas configurações do cloud-init
